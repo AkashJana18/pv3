@@ -36,9 +36,9 @@ const optionalSocialLinks: SocialLink[] = [
 export const siteConfig: SiteConfig = {
   site: {
     name: "Akash Jana",
-    title: "Akash Jana - Full-Stack Engineer | TypeScript, Rust & Solana",
+    title: "Akash Jana · Solana / Rust Engineer",
     description:
-      "Akash Jana is a full-stack engineer building web products, developer tools, and trading infrastructure with TypeScript, Rust, and Solana.",
+      "Akash Jana is a Solana and full-stack engineer building consensus simulators, VM conformance tooling, and trading products with Rust and TypeScript.",
     url: env.siteUrl,
     locale: "en_IN",
   },
@@ -46,9 +46,9 @@ export const siteConfig: SiteConfig = {
     name: "Akash Jana",
     givenName: "Akash",
     familyName: "Jana",
-    role: "Fullstack Engineer | Rust · TypeScript",
+    role: "Solana / Rust Engineer · Full-Stack",
     summary:
-      "Hi, I’m Akash a full-stack developer building web products, developer tools, and trading infrastructure. I work across TypeScript and modern web stacks, with deeper systems experience in Rust and hands-on work in the Solana ecosystem.",
+      "Hi, I’m Akash, a Solana and full-stack engineer based in Mumbai. I work in Rust and TypeScript on consensus simulators, VM conformance tooling, and the interfaces that make them usable.",
     location: "Mumbai, IN",
     timeZone: "Asia/Kolkata",
     weather: {
@@ -61,19 +61,6 @@ export const siteConfig: SiteConfig = {
   },
   summary: [
     [
-      { text: "I’ve earned " },
-      {
-        text: "$7.2k+ ",
-        emphasis: true,
-      },
-      { text: "through open-source contributions and  bounties." },
-    ],
-    [
-      {
-        text: "Currently building independently across web, trading infrastructure, and developer tooling.",
-      },
-    ],
-    [
       { text: "Solana Fellow at " },
       {
         text: "Superteam",
@@ -81,8 +68,21 @@ export const siteConfig: SiteConfig = {
         emphasis: true,
       },
       {
-        text: ", building and learning with the global Solana community.",
+        text: ", selected from 893 applicants and building with the global Solana community.",
       },
+    ],
+    [
+      {
+        text: "I build consensus simulators and VM conformance tooling in Rust, then ship the interfaces that make them usable.",
+      },
+    ],
+    [
+      { text: "I’ve earned " },
+      {
+        text: "$7.2k+ ",
+        emphasis: true,
+      },
+      { text: "through open-source contributions and bounties." },
     ],
     [
       {
